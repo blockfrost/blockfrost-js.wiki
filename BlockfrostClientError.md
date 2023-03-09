@@ -47,7 +47,7 @@ Error.constructor
 
 #### Defined in
 
-[src/utils/errors.ts:41](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/errors.ts#L41)
+[src/utils/errors.ts:41](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/errors.ts#L41)
 
 ## Properties
 
@@ -57,7 +57,7 @@ Error.constructor
 
 #### Defined in
 
-[src/utils/errors.ts:39](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/errors.ts#L39)
+[src/utils/errors.ts:39](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/errors.ts#L39)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[src/utils/errors.ts:40](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/errors.ts#L40)
+[src/utils/errors.ts:40](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/errors.ts#L40)
 
 ___
 

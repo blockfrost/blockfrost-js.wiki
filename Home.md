@@ -44,6 +44,8 @@ yarn add @blockfrost/blockfrost-js
 Using the SDK is pretty straight-forward as you can see from the following examples.
 For more examples take a look in [blockfrost-js-examples](https://github.com/blockfrost/blockfrost-js-examples) repository.
 
+For a list of all SDK methods [check out our wiki](https://github.com/blockfrost/blockfrost-js/wiki/BlockFrostAPI).
+
 ```ts
 const API = new Blockfrost.BlockFrostAPI({
   projectId: 'YOUR API KEY HERE', // see: https://blockfrost.io
@@ -260,7 +262,7 @@ console.log(res);
 // }
 ```
 
-For a more detailed list of possibilities, [check out the wiki](https://github.com/blockfrost/blockfrost-js/wiki).
+For a list of all SDK methods [check out the wiki](https://github.com/blockfrost/blockfrost-js/wiki/BlockFrostAPI).
 
 ## Development
 
@@ -271,4 +273,6 @@ For a more detailed list of possibilities, [check out the wiki](https://github.c
    - update [TSDoc](https://tsdoc.org/) for added method
 2. Add class method to `BlockfrostAPI` object in [src/BlockFrostAPI.ts](src/BlockFrostAPI.ts).
 3. Add unit-test fixture for the added method to [test/fixtures/endpoints.ts](test/fixtures/endpoints.ts)
-4. SHIP IT
+4. Regenerate wiki docs
+   - `yarn typedoc --theme github-wiki src/index.ts`
+   - push files to Wiki repository `https://github.com/blockfrost/blockfrost-js.wiki.git`

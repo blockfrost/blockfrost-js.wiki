@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[src/index.ts:16](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/index.ts#L16)
+[src/index.ts:16](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/index.ts#L16)
 
 ## Functions
 
@@ -40,23 +40,21 @@
 Derives an address with derivation path m/1852'/1815'/account'/role/addressIndex
 If role === 2 then it returns a stake address (m/1852'/1815'/account'/2/addressIndex)
 
-**`Returns`**
-
-Object with bech32 address and corresponding partial derivation path `{address: string, path: [role, addressIndex]}`
-
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `accountPublicKey` | `string` |
-| `role` | `number` |
-| `addressIndex` | `number` |
-| `isTestnet` | `boolean` |
-| `isByron?` | `boolean` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `accountPublicKey` | `string` | hex-encoded account public key |
+| `role` | `number` | role within derivation path `m/1852'/1815'/account'/role/addressIndex` |
+| `addressIndex` | `number` | address index within derivation path `m/1852'/1815'/account'/role/addressIndex` |
+| `isTestnet` | `boolean` | Whether to derive testnet address |
+| `isByron?` | `boolean` | Whether to derive Byron address (Optional, default false) |
 
 #### Returns
 
 `Object`
+
+Object with bech32 address and corresponding partial derivation path `{address: string, path: [role, addressIndex]}`
 
 | Name | Type |
 | :------ | :------ |
@@ -65,7 +63,7 @@ Object with bech32 address and corresponding partial derivation path `{address: 
 
 #### Defined in
 
-[src/utils/helpers.ts:20](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/helpers.ts#L20)
+[src/utils/helpers.ts:25](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/helpers.ts#L25)
 
 ___
 
@@ -73,20 +71,24 @@ ___
 
 ▸ **getFingerprint**(`policyId`, `assetName?`): `string`
 
+Calculates asset fingerprint.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `policyId` | `string` |
-| `assetName?` | `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `policyId` | `string` | Policy Id |
+| `assetName?` | `string` | hex-encoded asset name |
 
 #### Returns
 
 `string`
 
+Asset fingerprint for the given policy ID and asset name.
+
 #### Defined in
 
-[src/utils/helpers.ts:115](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/helpers.ts#L115)
+[src/utils/helpers.ts:127](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/helpers.ts#L127)
 
 ___
 
@@ -106,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/utils/helpers.ts:121](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/helpers.ts#L121)
+[src/utils/helpers.ts:133](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/helpers.ts#L133)
 
 ___
 
@@ -116,11 +118,16 @@ ___
 
 Verifies webhook signature
 
+**`Throws`**
+
+[SignatureVerificationError](../wiki/SignatureVerificationError)
+Thrown if the signature is not valid.
+
 #### Parameters
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `webhookPayload` | `unknown` | `undefined` | Buffer or stringified payload of the webhook request (). |
+| `webhookPayload` | `unknown` | `undefined` | Buffer or stringified payload of the webhook request. |
 | `signatureHeader` | `string` \| `string`[] | `undefined` | Buffer or stringified Blockfrost-Signature header. |
 | `secret` | `string` | `undefined` | Auth token for the webhook. |
 | `timestampToleranceSeconds` | `number` | `600` | Time tolerance affecting signature validity. Optional, by default signatures older than 600s are considered invalid. |
@@ -133,4 +140,4 @@ Boolean indicating whether the signature is valid.
 
 #### Defined in
 
-[src/utils/helpers.ts:145](https://github.com/blockfrost/blockfrost-js/blob/70579e8/src/utils/helpers.ts#L145)
+[src/utils/helpers.ts:159](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/utils/helpers.ts#L159)
