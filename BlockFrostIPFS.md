@@ -9,17 +9,11 @@
 ### Properties
 
 - [add](../wiki/BlockFrostIPFS#add)
-- [apiUrl](../wiki/BlockFrostIPFS#apiurl)
 - [gateway](../wiki/BlockFrostIPFS#gateway)
-- [instance](../wiki/BlockFrostIPFS#instance)
 - [list](../wiki/BlockFrostIPFS#list)
 - [listByPath](../wiki/BlockFrostIPFS#listbypath)
-- [options](../wiki/BlockFrostIPFS#options)
 - [pin](../wiki/BlockFrostIPFS#pin)
 - [pinRemove](../wiki/BlockFrostIPFS#pinremove)
-- [projectId](../wiki/BlockFrostIPFS#projectid)
-- [rateLimiter](../wiki/BlockFrostIPFS#ratelimiter)
-- [userAgent](../wiki/BlockFrostIPFS#useragent)
 
 ## Constructors
 
@@ -35,7 +29,7 @@
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:27](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L27)
+[src/BlockFrostIPFS.ts:34](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L34)
 
 ## Properties
 
@@ -72,17 +66,7 @@ information about added ipfs object
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:51](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L51)
-
-___
-
-### apiUrl
-
-• **apiUrl**: `string`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:20](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L20)
+[src/BlockFrostIPFS.ts:58](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L58)
 
 ___
 
@@ -119,17 +103,7 @@ the object content
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:52](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L52)
-
-___
-
-### instance
-
-• **instance**: `Got`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:24](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L24)
+[src/BlockFrostIPFS.ts:59](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L59)
 
 ___
 
@@ -162,7 +136,7 @@ List of pinned IPFS objects
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:55](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L55)
+[src/BlockFrostIPFS.ts:62](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L62)
 
 ___
 
@@ -195,17 +169,7 @@ List of pinned IPFS objects
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:54](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L54)
-
-___
-
-### options
-
-• **options**: `ValidatedOptions`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:23](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L23)
+[src/BlockFrostIPFS.ts:61](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L61)
 
 ___
 
@@ -242,7 +206,7 @@ Pinned object
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:53](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L53)
+[src/BlockFrostIPFS.ts:60](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L60)
 
 ___
 
@@ -275,34 +239,4 @@ List of pinned IPFS objects
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:56](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L56)
-
-___
-
-### projectId
-
-• `Optional` **projectId**: `string`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:21](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L21)
-
-___
-
-### rateLimiter
-
-• **rateLimiter**: `undefined` \| `Bottleneck`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:25](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L25)
-
-___
-
-### userAgent
-
-• `Optional` **userAgent**: `string`
-
-#### Defined in
-
-[src/BlockFrostIPFS.ts:22](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostIPFS.ts#L22)
+[src/BlockFrostIPFS.ts:63](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostIPFS.ts#L63)

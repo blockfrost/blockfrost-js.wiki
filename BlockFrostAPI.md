@@ -71,7 +71,6 @@
 - [genesis](../wiki/BlockFrostAPI#genesis)
 - [health](../wiki/BlockFrostAPI#health)
 - [healthClock](../wiki/BlockFrostAPI#healthclock)
-- [instance](../wiki/BlockFrostAPI#instance)
 - [mempool](../wiki/BlockFrostAPI#mempool)
 - [mempoolAll](../wiki/BlockFrostAPI#mempoolall)
 - [mempoolTx](../wiki/BlockFrostAPI#mempooltx)
@@ -88,7 +87,6 @@
 - [nutlinkAddressTickersAll](../wiki/BlockFrostAPI#nutlinkaddresstickersall)
 - [nutlinkTickers](../wiki/BlockFrostAPI#nutlinktickers)
 - [nutlinkTickersAll](../wiki/BlockFrostAPI#nutlinktickersall)
-- [options](../wiki/BlockFrostAPI#options)
 - [poolMetadata](../wiki/BlockFrostAPI#poolmetadata)
 - [pools](../wiki/BlockFrostAPI#pools)
 - [poolsAll](../wiki/BlockFrostAPI#poolsall)
@@ -102,8 +100,6 @@
 - [poolsExtendedAll](../wiki/BlockFrostAPI#poolsextendedall)
 - [poolsRetired](../wiki/BlockFrostAPI#poolsretired)
 - [poolsRetiring](../wiki/BlockFrostAPI#poolsretiring)
-- [projectId](../wiki/BlockFrostAPI#projectid)
-- [rateLimiter](../wiki/BlockFrostAPI#ratelimiter)
 - [root](../wiki/BlockFrostAPI#root)
 - [scripts](../wiki/BlockFrostAPI#scripts)
 - [scriptsByHash](../wiki/BlockFrostAPI#scriptsbyhash)
@@ -124,7 +120,6 @@
 - [txsStakes](../wiki/BlockFrostAPI#txsstakes)
 - [txsUtxos](../wiki/BlockFrostAPI#txsutxos)
 - [txsWithdrawals](../wiki/BlockFrostAPI#txswithdrawals)
-- [userAgent](../wiki/BlockFrostAPI#useragent)
 
 ## Constructors
 
@@ -140,7 +135,7 @@
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:158](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L158)
+[src/BlockFrostAPI.ts:164](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L164)
 
 ## Properties
 
@@ -173,7 +168,7 @@ Information about a specific stake account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:193](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L193)
+[src/BlockFrostAPI.ts:199](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L199)
 
 ___
 
@@ -212,7 +207,7 @@ Information about the addresses of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:206](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L206)
+[src/BlockFrostAPI.ts:212](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L212)
 
 ___
 
@@ -251,7 +246,7 @@ Information about the addresses of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:207](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L207)
+[src/BlockFrostAPI.ts:213](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L213)
 
 ___
 
@@ -285,7 +280,7 @@ Assets associated with the account addresses
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:208](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L208)
+[src/BlockFrostAPI.ts:214](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L214)
 
 ___
 
@@ -323,7 +318,7 @@ Assets associated with the account addresses
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:209](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L209)
+[src/BlockFrostAPI.ts:215](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L215)
 
 ___
 
@@ -356,7 +351,7 @@ Summed details of the addresses associated with a given account
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:210](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L210)
+[src/BlockFrostAPI.ts:216](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L216)
 
 ___
 
@@ -390,7 +385,7 @@ Information about the delegation of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:194](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L194)
+[src/BlockFrostAPI.ts:200](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L200)
 
 ___
 
@@ -428,7 +423,7 @@ Information about the delegation of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:195](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L195)
+[src/BlockFrostAPI.ts:201](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L201)
 
 ___
 
@@ -462,7 +457,7 @@ Information about the history of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:200](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L200)
+[src/BlockFrostAPI.ts:206](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L206)
 
 ___
 
@@ -500,7 +495,7 @@ Information about the history of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:201](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L201)
+[src/BlockFrostAPI.ts:207](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L207)
 
 ___
 
@@ -534,7 +529,7 @@ Information about the MIRs of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:204](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L204)
+[src/BlockFrostAPI.ts:210](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L210)
 
 ___
 
@@ -572,7 +567,7 @@ Information about the MIRs of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:205](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L205)
+[src/BlockFrostAPI.ts:211](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L211)
 
 ___
 
@@ -606,7 +601,7 @@ Information about the registrations and deregistrations of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:196](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L196)
+[src/BlockFrostAPI.ts:202](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L202)
 
 ___
 
@@ -644,7 +639,7 @@ Information about the registrations and deregistrations of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:197](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L197)
+[src/BlockFrostAPI.ts:203](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L203)
 
 ___
 
@@ -678,7 +673,7 @@ Information about the history of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:198](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L198)
+[src/BlockFrostAPI.ts:204](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L204)
 
 ___
 
@@ -716,7 +711,7 @@ Information about the reward history of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:199](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L199)
+[src/BlockFrostAPI.ts:205](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L205)
 
 ___
 
@@ -750,7 +745,7 @@ Information about the withdrawals of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:202](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L202)
+[src/BlockFrostAPI.ts:208](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L208)
 
 ___
 
@@ -788,7 +783,7 @@ Information about all withdrawals of a specific account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:203](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L203)
+[src/BlockFrostAPI.ts:209](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L209)
 
 ___
 
@@ -821,7 +816,7 @@ Information about a specific stake account.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:221](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L221)
+[src/BlockFrostAPI.ts:227](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L227)
 
 ___
 
@@ -858,7 +853,7 @@ Extended information about a specific address
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:223](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L223)
+[src/BlockFrostAPI.ts:229](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L229)
 
 ___
 
@@ -892,7 +887,7 @@ Aggregated details about an address (received assets, sent assets, number of tra
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:222](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L222)
+[src/BlockFrostAPI.ts:228](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L228)
 
 ___
 
@@ -927,7 +922,7 @@ Extended information about a specific address
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:224](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L224)
+[src/BlockFrostAPI.ts:230](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L230)
 
 ___
 
@@ -966,7 +961,7 @@ Extended information about a specific address
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:225](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L225)
+[src/BlockFrostAPI.ts:231](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L231)
 
 ___
 
@@ -1000,7 +995,7 @@ UTXOs of the address
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:226](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L226)
+[src/BlockFrostAPI.ts:232](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L232)
 
 ___
 
@@ -1038,7 +1033,7 @@ UTXOs of the address
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:227](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L227)
+[src/BlockFrostAPI.ts:233](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L233)
 
 ___
 
@@ -1073,7 +1068,7 @@ List of the address's utxos containing a given asset
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:228](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L228)
+[src/BlockFrostAPI.ts:234](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L234)
 
 ___
 
@@ -1112,7 +1107,7 @@ List of the address's utxos containing a given asset
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:229](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L229)
+[src/BlockFrostAPI.ts:235](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L235)
 
 ___
 
@@ -1122,7 +1117,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:151](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L151)
+[src/BlockFrostAPI.ts:152](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L152)
 
 ___
 
@@ -1159,7 +1154,7 @@ List of assets
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:212](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L212)
+[src/BlockFrostAPI.ts:218](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L218)
 
 ___
 
@@ -1193,7 +1188,7 @@ List of a addresses containing a specific asset.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:217](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L217)
+[src/BlockFrostAPI.ts:223](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L223)
 
 ___
 
@@ -1226,7 +1221,7 @@ Information about a specific asset.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:213](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L213)
+[src/BlockFrostAPI.ts:219](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L219)
 
 ___
 
@@ -1260,7 +1255,7 @@ History of a specific asset.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:214](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L214)
+[src/BlockFrostAPI.ts:220](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L220)
 
 ___
 
@@ -1298,7 +1293,7 @@ Whole history of a specific asset.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:215](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L215)
+[src/BlockFrostAPI.ts:221](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L221)
 
 ___
 
@@ -1332,7 +1327,7 @@ List of assets minted under a specific policy.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:218](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L218)
+[src/BlockFrostAPI.ts:224](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L224)
 
 ___
 
@@ -1370,7 +1365,7 @@ List of asset minted under a specific policy.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:219](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L219)
+[src/BlockFrostAPI.ts:225](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L225)
 
 ___
 
@@ -1404,7 +1399,7 @@ List of a specific asset transactions.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:216](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L216)
+[src/BlockFrostAPI.ts:222](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L222)
 
 ___
 
@@ -1437,7 +1432,7 @@ Specific block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:231](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L231)
+[src/BlockFrostAPI.ts:237](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L237)
 
 ___
 
@@ -1475,7 +1470,7 @@ List of addresses affected in the specified block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:239](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L239)
+[src/BlockFrostAPI.ts:245](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L245)
 
 ___
 
@@ -1513,7 +1508,7 @@ List of addresses affected in the specified block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:240](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L240)
+[src/BlockFrostAPI.ts:246](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L246)
 
 ___
 
@@ -1545,7 +1540,7 @@ latest block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:232](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L232)
+[src/BlockFrostAPI.ts:238](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L238)
 
 ___
 
@@ -1578,7 +1573,7 @@ transactions within the latest block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:233](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L233)
+[src/BlockFrostAPI.ts:239](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L239)
 
 ___
 
@@ -1615,7 +1610,7 @@ transactions within the latest block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:234](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L234)
+[src/BlockFrostAPI.ts:240](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L240)
 
 ___
 
@@ -1649,7 +1644,7 @@ List of blocks following a specific block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:235](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L235)
+[src/BlockFrostAPI.ts:241](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L241)
 
 ___
 
@@ -1683,7 +1678,7 @@ List of blocks preceding a specific block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:236](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L236)
+[src/BlockFrostAPI.ts:242](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L242)
 
 ___
 
@@ -1717,7 +1712,7 @@ Transactions within the specific block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:237](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L237)
+[src/BlockFrostAPI.ts:243](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L243)
 
 ___
 
@@ -1755,7 +1750,7 @@ All transactions within the specific block
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:238](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L238)
+[src/BlockFrostAPI.ts:244](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L244)
 
 ___
 
@@ -1788,7 +1783,7 @@ Information about a specific epoch.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:242](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L242)
+[src/BlockFrostAPI.ts:248](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L248)
 
 ___
 
@@ -1822,7 +1817,7 @@ Blocks minted for the epoch specified
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:243](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L243)
+[src/BlockFrostAPI.ts:249](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L249)
 
 ___
 
@@ -1860,7 +1855,7 @@ Blocks minted for the epoch specified
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:244](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L244)
+[src/BlockFrostAPI.ts:250](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L250)
 
 ___
 
@@ -1895,7 +1890,7 @@ Blocks minted for the epoch specified by stake pool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:245](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L245)
+[src/BlockFrostAPI.ts:251](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L251)
 
 ___
 
@@ -1934,7 +1929,7 @@ Blocks minted for the epoch specified by stake pool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:246](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L246)
+[src/BlockFrostAPI.ts:252](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L252)
 
 ___
 
@@ -1966,7 +1961,7 @@ Information about the current epoch.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:247](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L247)
+[src/BlockFrostAPI.ts:253](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L253)
 
 ___
 
@@ -1998,7 +1993,7 @@ Protocol parameters for the latest epoch
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:250](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L250)
+[src/BlockFrostAPI.ts:256](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L256)
 
 ___
 
@@ -2032,7 +2027,7 @@ List of epochs following a specific epoch.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:248](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L248)
+[src/BlockFrostAPI.ts:254](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L254)
 
 ___
 
@@ -2065,7 +2060,7 @@ Protocol parameters for the epoch specified
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:249](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L249)
+[src/BlockFrostAPI.ts:255](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L255)
 
 ___
 
@@ -2099,7 +2094,7 @@ List of epochs preceding a specific epoch.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:251](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L251)
+[src/BlockFrostAPI.ts:257](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L257)
 
 ___
 
@@ -2133,7 +2128,7 @@ Active stake distribution for the specified epoch
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:252](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L252)
+[src/BlockFrostAPI.ts:258](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L258)
 
 ___
 
@@ -2171,7 +2166,7 @@ Active stake distribution for the specified epoch
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:253](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L253)
+[src/BlockFrostAPI.ts:259](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L259)
 
 ___
 
@@ -2206,7 +2201,7 @@ Active stake distribution for the epoch specified by stake pool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:254](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L254)
+[src/BlockFrostAPI.ts:260](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L260)
 
 ___
 
@@ -2245,7 +2240,7 @@ Active stake distribution for the epoch specified by stake pool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:255](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L255)
+[src/BlockFrostAPI.ts:261](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L261)
 
 ___
 
@@ -2277,7 +2272,7 @@ Genesis parameters
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:259](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L259)
+[src/BlockFrostAPI.ts:265](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L265)
 
 ___
 
@@ -2313,7 +2308,7 @@ Backend status in the format `{is_healthy: boolean}`
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:257](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L257)
+[src/BlockFrostAPI.ts:263](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L263)
 
 ___
 
@@ -2345,17 +2340,7 @@ Unix time in the format `{server_time: number}`
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:258](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L258)
-
-___
-
-### instance
-
-• **instance**: `Got`
-
-#### Defined in
-
-[src/BlockFrostAPI.ts:155](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L155)
+[src/BlockFrostAPI.ts:264](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L264)
 
 ___
 
@@ -2392,7 +2377,7 @@ List of transactions in Blockfrost Mempool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:261](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L261)
+[src/BlockFrostAPI.ts:267](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L267)
 
 ___
 
@@ -2429,7 +2414,7 @@ List of transactions in Blockfrost Mempool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:262](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L262)
+[src/BlockFrostAPI.ts:268](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L268)
 
 ___
 
@@ -2462,7 +2447,7 @@ Specific mempool transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:263](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L263)
+[src/BlockFrostAPI.ts:269](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L269)
 
 ___
 
@@ -2496,7 +2481,7 @@ List of transaction metadata for the specific label
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:265](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L265)
+[src/BlockFrostAPI.ts:271](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L271)
 
 ___
 
@@ -2530,7 +2515,7 @@ List of transaction metadata for the specific label
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:266](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L266)
+[src/BlockFrostAPI.ts:272](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L272)
 
 ___
 
@@ -2563,7 +2548,7 @@ List of all used transaction metadata labels
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:267](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L267)
+[src/BlockFrostAPI.ts:273](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L273)
 
 ___
 
@@ -2595,7 +2580,7 @@ Usage metrics for the last 30 days
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:269](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L269)
+[src/BlockFrostAPI.ts:275](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L275)
 
 ___
 
@@ -2627,7 +2612,7 @@ Usage metrics for the last 30 days
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:270](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L270)
+[src/BlockFrostAPI.ts:276](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L276)
 
 ___
 
@@ -2659,7 +2644,7 @@ Detailed network information.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:317](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L317)
+[src/BlockFrostAPI.ts:323](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L323)
 
 ___
 
@@ -2684,7 +2669,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:272](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L272)
+[src/BlockFrostAPI.ts:278](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L278)
 
 ___
 
@@ -2711,7 +2696,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:273](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L273)
+[src/BlockFrostAPI.ts:279](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L279)
 
 ___
 
@@ -2738,7 +2723,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:276](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L276)
+[src/BlockFrostAPI.ts:282](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L282)
 
 ___
 
@@ -2764,7 +2749,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:274](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L274)
+[src/BlockFrostAPI.ts:280](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L280)
 
 ___
 
@@ -2790,7 +2775,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:275](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L275)
+[src/BlockFrostAPI.ts:281](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L281)
 
 ___
 
@@ -2816,7 +2801,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:277](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L277)
+[src/BlockFrostAPI.ts:283](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L283)
 
 ___
 
@@ -2842,17 +2827,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:278](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L278)
-
-___
-
-### options
-
-• **options**: `ValidatedOptions`
-
-#### Defined in
-
-[src/BlockFrostAPI.ts:154](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L154)
+[src/BlockFrostAPI.ts:284](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L284)
 
 ___
 
@@ -2885,7 +2860,7 @@ Stake pool registration metadata
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:282](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L282)
+[src/BlockFrostAPI.ts:288](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L288)
 
 ___
 
@@ -2918,7 +2893,7 @@ List of registered stake pools.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:280](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L280)
+[src/BlockFrostAPI.ts:286](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L286)
 
 ___
 
@@ -2955,7 +2930,7 @@ List of registered stake pools.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:281](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L281)
+[src/BlockFrostAPI.ts:287](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L287)
 
 ___
 
@@ -2988,7 +2963,7 @@ Information of a specific stake pool.
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:283](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L283)
+[src/BlockFrostAPI.ts:289](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L289)
 
 ___
 
@@ -3022,7 +2997,7 @@ List of stake pool blocks
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:284](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L284)
+[src/BlockFrostAPI.ts:290](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L290)
 
 ___
 
@@ -3056,7 +3031,7 @@ Current stake pool delegators
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:285](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L285)
+[src/BlockFrostAPI.ts:291](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L291)
 
 ___
 
@@ -3090,7 +3065,7 @@ List of stake pool parameters per epoch
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:286](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L286)
+[src/BlockFrostAPI.ts:292](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L292)
 
 ___
 
@@ -3123,7 +3098,7 @@ Stake pool relays
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:287](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L287)
+[src/BlockFrostAPI.ts:293](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L293)
 
 ___
 
@@ -3157,7 +3132,7 @@ List of certificate updates to the stake pool
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:288](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L288)
+[src/BlockFrostAPI.ts:294](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L294)
 
 ___
 
@@ -3190,7 +3165,7 @@ List of registered stake pools with additional information
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:291](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L291)
+[src/BlockFrostAPI.ts:297](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L297)
 
 ___
 
@@ -3227,7 +3202,7 @@ List of registered stake pools with additional information
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:292](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L292)
+[src/BlockFrostAPI.ts:298](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L298)
 
 ___
 
@@ -3252,7 +3227,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:289](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L289)
+[src/BlockFrostAPI.ts:295](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L295)
 
 ___
 
@@ -3285,27 +3260,7 @@ List of stake pools retiring in the upcoming epochs
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:290](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L290)
-
-___
-
-### projectId
-
-• `Optional` **projectId**: `string`
-
-#### Defined in
-
-[src/BlockFrostAPI.ts:152](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L152)
-
-___
-
-### rateLimiter
-
-• **rateLimiter**: `undefined` \| `Bottleneck`
-
-#### Defined in
-
-[src/BlockFrostAPI.ts:156](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L156)
+[src/BlockFrostAPI.ts:296](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L296)
 
 ___
 
@@ -3333,7 +3288,7 @@ Backend version in a format `{ url: string; version: string }`
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:294](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L294)
+[src/BlockFrostAPI.ts:300](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L300)
 
 ___
 
@@ -3366,7 +3321,7 @@ List of scripts
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:296](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L296)
+[src/BlockFrostAPI.ts:302](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L302)
 
 ___
 
@@ -3399,7 +3354,7 @@ Information about a specific script
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:297](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L297)
+[src/BlockFrostAPI.ts:303](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L303)
 
 ___
 
@@ -3432,7 +3387,7 @@ CBOR representation of a plutus script
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:299](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L299)
+[src/BlockFrostAPI.ts:305](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L305)
 
 ___
 
@@ -3465,7 +3420,7 @@ JSON value of a datum specified by its hash
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:300](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L300)
+[src/BlockFrostAPI.ts:306](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L306)
 
 ___
 
@@ -3498,7 +3453,7 @@ JSON value of a datum specified by its hash
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:301](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L301)
+[src/BlockFrostAPI.ts:307](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L307)
 
 ___
 
@@ -3531,7 +3486,7 @@ JSON representation of a timelock script
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:298](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L298)
+[src/BlockFrostAPI.ts:304](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L304)
 
 ___
 
@@ -3564,7 +3519,7 @@ List of redeemers of a specific script
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:302](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L302)
+[src/BlockFrostAPI.ts:308](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L308)
 
 ___
 
@@ -3597,7 +3552,7 @@ ID of the submitted transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:315](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L315)
+[src/BlockFrostAPI.ts:321](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L321)
 
 ___
 
@@ -3630,7 +3585,7 @@ Transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:304](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L304)
+[src/BlockFrostAPI.ts:310](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L310)
 
 ___
 
@@ -3663,7 +3618,7 @@ List of delegation certificates within the transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:306](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L306)
+[src/BlockFrostAPI.ts:312](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L312)
 
 ___
 
@@ -3696,7 +3651,7 @@ Transaction metadata in JSON
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:313](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L313)
+[src/BlockFrostAPI.ts:319](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L319)
 
 ___
 
@@ -3729,7 +3684,7 @@ Transaction metadata in CBOR
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:305](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L305)
+[src/BlockFrostAPI.ts:311](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L311)
 
 ___
 
@@ -3762,7 +3717,7 @@ List of Move Instantaneous Rewards (MIRs) within the transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:312](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L312)
+[src/BlockFrostAPI.ts:318](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L318)
 
 ___
 
@@ -3795,7 +3750,7 @@ List of stake pool retirement certificates
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:307](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L307)
+[src/BlockFrostAPI.ts:313](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L313)
 
 ___
 
@@ -3828,7 +3783,7 @@ List of stake pool registration and update certificates within a specific transa
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:308](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L308)
+[src/BlockFrostAPI.ts:314](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L314)
 
 ___
 
@@ -3861,7 +3816,7 @@ Transaction redeemers
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:314](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L314)
+[src/BlockFrostAPI.ts:320](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L320)
 
 ___
 
@@ -3894,7 +3849,7 @@ List of (de)registration certificates within the transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:309](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L309)
+[src/BlockFrostAPI.ts:315](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L315)
 
 ___
 
@@ -3927,7 +3882,7 @@ Transaction inputs and outputs
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:310](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L310)
+[src/BlockFrostAPI.ts:316](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L316)
 
 ___
 
@@ -3960,14 +3915,4 @@ List of withdrawals within the transaction
 
 #### Defined in
 
-[src/BlockFrostAPI.ts:311](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L311)
-
-___
-
-### userAgent
-
-• `Optional` **userAgent**: `string`
-
-#### Defined in
-
-[src/BlockFrostAPI.ts:153](https://github.com/blockfrost/blockfrost-js/blob/2cc5738/src/BlockFrostAPI.ts#L153)
+[src/BlockFrostAPI.ts:317](https://github.com/blockfrost/blockfrost-js/blob/1e36ae5/src/BlockFrostAPI.ts#L317)
