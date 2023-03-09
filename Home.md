@@ -124,7 +124,7 @@ try {
 
 ## Examples
 
-For more examples take a look in [examples](https://github.com/blockfrost/blockfrost-js-examples) directory.
+For more examples take a look in [blockfrost-js-examples](https://github.com/blockfrost/blockfrost-js-examples) repository.
 
 For a list of all SDK methods [check out our wiki](https://github.com/blockfrost/blockfrost-js/wiki/BlockFrostAPI).
 
