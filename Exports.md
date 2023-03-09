@@ -42,7 +42,7 @@ If role is set to `2` then it returns a stake address (`m/1852'/1815'/account'/2
 
 **`Example`**
 
-```
+```ts
 const Blockfrost = require('@blockfrost/blockfrost-js');
 const res = Blockfrost.deriveAddress(
 '7ec9738746cb4708df52a455b43aa3fdee8955abaf37f68ffc79bb84fbf9e1b39d77e2deb9749faf890ff8326d350ed3fd0e4aa271b35cad063692af87102152',
@@ -92,7 +92,7 @@ Calculates asset fingerprint.
 
 **`Example`**
 
-```
+```ts
 const Blockfrost = require('@blockfrost/blockfrost-js');
 const res = Blockfrost.getFingerprint(
  '00000002df633853f6a47465c9496721d2d5b1291b8398016c0e87ae',
@@ -129,7 +129,7 @@ Parses asset hex and returns its policy ID, asset name and fingerprint.
 
 **`Example`**
 
-```
+```ts
 const Blockfrost = require('@blockfrost/blockfrost-js');
 const res = Blockfrost.parseAsset('00000002df633853f6a47465c9496721d2d5b1291b8398016c0e87ae6e7574636f696e');
 console.log(res);
