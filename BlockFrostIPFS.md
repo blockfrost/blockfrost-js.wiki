@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:27](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L27)
+[src/BlockFrostIPFS.ts:27](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L27)
 
 ## Properties
 
@@ -64,7 +64,7 @@ information about added ipfs object
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:56](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L56)
+[src/BlockFrostIPFS.ts:56](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L56)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:20](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L20)
+[src/BlockFrostIPFS.ts:20](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L20)
 
 ___
 
@@ -103,7 +103,7 @@ the object content
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:64](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L64)
+[src/BlockFrostIPFS.ts:64](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L64)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:24](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L24)
+[src/BlockFrostIPFS.ts:24](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L24)
 
 ___
 
@@ -142,7 +142,7 @@ list of pinned objects
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:88](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L88)
+[src/BlockFrostIPFS.ts:88](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L88)
 
 ___
 
@@ -171,7 +171,7 @@ list of pinned objects
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:80](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L80)
+[src/BlockFrostIPFS.ts:80](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L80)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:23](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L23)
+[src/BlockFrostIPFS.ts:23](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L23)
 
 ___
 
@@ -210,7 +210,7 @@ pinned object
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:72](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L72)
+[src/BlockFrostIPFS.ts:72](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L72)
 
 ___
 
@@ -239,7 +239,7 @@ removed pinned object
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:96](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L96)
+[src/BlockFrostIPFS.ts:96](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L96)
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:21](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L21)
+[src/BlockFrostIPFS.ts:21](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L21)
 
 ___
 
@@ -259,7 +259,7 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:25](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L25)
+[src/BlockFrostIPFS.ts:25](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L25)
 
 ___
 
@@ -269,4 +269,4 @@ ___
 
 #### Defined in
 
-[src/BlockFrostIPFS.ts:22](https://github.com/blockfrost/blockfrost-js/blob/a15e35f/src/BlockFrostIPFS.ts#L22)
+[src/BlockFrostIPFS.ts:22](https://github.com/blockfrost/blockfrost-js/blob/0e298f6/src/BlockFrostIPFS.ts#L22)
